@@ -6,7 +6,7 @@
 
 ## Sobre mí
 
-Soy estudiante de Actuaría y Ciencia de Datos en México, con especial interés en la aplicación de las matemáticas, la estadística y la tecnología para resolver problemas empresariales.
+Soy estudiante de Actuaría y Ciencia de Datos en la Universidad Michoacana de San Nicolás de Hidalgo, en la ciudad de Morelia Michoacán, con especial interés en la aplicación de las matemáticas, la estadística y la tecnología para resolver problemas empresariales.
 
 Mi objetivo profesional es especializarme en Ciencia de Datos aplicada a la administración, las finanzas, la inteligencia comercial y la toma de decisiones estratégicas.
 
